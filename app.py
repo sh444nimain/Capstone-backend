@@ -20,9 +20,9 @@ CORS(app)
 
 # LOAD MODEL DAN DATASET
 try:
-    df = pd.read_csv('data/processed/cleaned_all_job.csv')
-    tfidf_vectorizer = joblib.load('data/processed/tfidf_vectorizer.pkl')
-    tfidf_matrix = joblib.load('data/processed/tfidf_matrix.pkl')
+    df = pd.read_csv('Data/processed/cleaned_all_job.csv')
+    tfidf_vectorizer = joblib.load('Data/processed/tfidf_vectorizer.pkl')
+    tfidf_matrix = joblib.load('Data/processed/tfidf_matrix.pkl')
     print("✅ Model TF-IDF dan Dataset Berhasil Dimuat!")
 except Exception as e:
     print(f"❌ Gagal memuat file model/data: {str(e)}")
