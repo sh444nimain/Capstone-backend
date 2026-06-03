@@ -9,6 +9,7 @@ from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 from nltk.stem import PorterStemmer
 import nltk
+import os
 
 # Download semua resource NLTK yang dibutuhkan oleh tim Data Science
 nltk.download('punkt')
@@ -96,4 +97,7 @@ def predict():
         return jsonify({"error": str(e)}), 500
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 5001)))
+    app.run(
+        host='0.0.0.0',
+        port=int(os.environ.get('PORT', 5001))
+    )
