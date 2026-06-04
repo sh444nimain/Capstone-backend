@@ -40,6 +40,13 @@ def preprocess_text(text):
     tokens = [stemmer.stem(word) for word in tokens if word not in stop_words]
     return ' '.join(tokens)
 
+@app.route('/', methods=['GET'])
+def home():
+    return {
+        "status": "success",
+        "message": "Backend SkillMatch.AI aktif"
+    }
+
 @app.route('/predict', methods=['POST'])
 def predict():
     try:
